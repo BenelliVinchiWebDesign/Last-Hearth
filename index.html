@@ -312,7 +312,7 @@ body.career #people,body.career #fpanel{top:150px;max-height:calc(100% - 330px)}
 <div id="tray"><div id="tabs"></div><div id="tools"></div></div>
 <div id="menu" hidden><div class="mwrap">
 <div class="embers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<h1>LAST HEARTH</h1><p class="tag">Many peoples. One long night.</p><p class="tag2">Four peoples · a cult of the dead · dragons, krakens and alien fleets · dynasties of heirs, traits and legendary gear</p>
+<h1>LAST HEARTH</h1><div style="display:inline-block;margin:8px 0 2px;padding:5px 14px;border:2px solid #ffd24a;color:#ffd24a;background:rgba(255,210,74,.1);font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;border-radius:999px;box-shadow:0 0 18px rgba(255,210,74,.25)">Alpha V1 · Stress Test</div><p class="tag">Many peoples. One long night.</p><p class="tag2">Four peoples · a cult of the dead · dragons, krakens and alien fleets · dynasties of heirs, traits and legendary gear</p>
 <div class="modes">
 <section class="mode" id="modeSand"><div class="mhead" role="button" tabindex="0" aria-expanded="false"><div><span class="kick">Mode one</span><h2>Sandbox: Age of Hearths</h2><p>Play god. Watch civilizations rise, split, war and fall.</p><div class="chips"><span>Open world</span><span>World events</span><span>Dynasties</span></div></div><i class="chev"></i></div>
 <div class="mdrop"><div class="mdin"><p class="mdesc">Raise or watch whole civilizations: humans, orcs, elves and dwarves wage war, split, trade blows with the dead and the cult, and write their own history.</p>
@@ -347,7 +347,7 @@ body.career #people,body.career #fpanel{top:150px;max-height:calc(100% - 330px)}
 <div class="mfoot"><button id="mContinue" hidden>Continue game</button><button id="mLoad">Load game</button><button id="mHow">How to play</button></div>
 <div id="how" hidden><b>Look tool / right-drag:</b> pan. <b>Wheel or pinch:</b> zoom. <b>Space:</b> pause.<br><b>Folk, Build, Land, Undead, Powers:</b> the bottom tabs let you place people, buildings, terrain, zombies and divine powers.<br><b>Faction tabs</b> (top) show each civilization. <b>People</b> lists every named character, <b>Log</b> follows events live.<br><b>+10 / +100 yrs</b> skips ahead so you can watch history unfold. Night waves of the dead come every dusk, so build walls and towers.<br><b>Campaign:</b> build your Hearthhold, level your hero and clear missions. <b>Endless:</b> WASD or the touch joystick to move, click or auto-fire to shoot, Q E R F for your powers.</div>
 </div></div>
-<div id="splash"><canvas id="splashIntro"></canvas><canvas class="art" id="splashArt"></canvas><div class="title"><div class="embers" style="display:flex;gap:8px;height:10px"><i style="width:6px;height:6px;background:#ffb347"></i><i style="width:6px;height:6px;background:#ff7a2a"></i><i style="width:6px;height:6px;background:#ffd36b"></i></div><h1>LAST HEARTH</h1><h2>ZIVILIZATION</h2><div class="tline">Build a realm · lead a campaign · survive the dead</div><div class="modes"><span>Sandbox</span><span>Realm RTS</span><span>The Last Hearth</span><span class="nc">Necromancer Endless</span></div><div class="go">Click to start</div></div></div>
+<div id="splash"><canvas id="splashIntro"></canvas><canvas class="art" id="splashArt"></canvas><div class="title"><div class="embers" style="display:flex;gap:8px;height:10px"><i style="width:6px;height:6px;background:#ffb347"></i><i style="width:6px;height:6px;background:#ff7a2a"></i><i style="width:6px;height:6px;background:#ffd36b"></i></div><h1>LAST HEARTH</h1><h2>ZIVILIZATION</h2><div style="display:inline-block;margin:8px 0 2px;padding:5px 14px;border:2px solid #ffd24a;color:#ffd24a;background:rgba(255,210,74,.1);font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;border-radius:999px;box-shadow:0 0 18px rgba(255,210,74,.25)">Alpha V1 · Stress Test</div><div class="tline">Build a realm · lead a campaign · survive the dead</div><div class="modes"><span>Sandbox</span><span>Realm RTS</span><span>The Last Hearth</span><span class="nc">Necromancer Endless</span></div><div class="go">Click to start</div></div></div>
 <div id="modal" hidden><div id="modalBody"></div></div>
 <div id="over" hidden><div><h2>The hearth went cold</h2><p id="overTxt"></p><button id="again">Start a new map</button></div></div>
 </div>
@@ -3115,6 +3115,7 @@ const HELP=[
 <p><b>Bosses</b> arrive on a timer, with their own music. Random power-ups drop: Bloodfrenzy (faster fire), Aegis of Bone (brief invulnerability) and Soul Surge (double souls).</p>
 <p><b>Weapons.</b> There are 10 weapon types: Bone Staff, Katana, Crossbow, Pistol, Shotgun, SMG, Flamethrower, Rocket Launcher, Railgun and Ray Gun. Rarity runs Common (grey), Uncommon, Rare, Epic, Legendary to Mythic (pink); higher rarity means more damage and more attachment slots. Foes sometimes drop a weapon and bosses drop better ones. Walk over it and a card shows the <b>found</b> and <b>equipped</b> weapon side by side with their base stats: press <b>Enter</b> or <b>1</b> to swap, <b>Esc</b> or <b>2</b> to keep yours.</p>
 <p><b>Weapon levels and attachments.</b> Your held weapon earns XP from kills and levels up to <b>10</b>, adding damage and fire rate each level. Drops can carry random attachments (extended mag, long barrel, scope, laser, incendiary, frost, chain, vampiric, siphon, explosive, twin shot). Weapon cores, upgrade kits, Overcharge (damage) and Overclock (fire rate) power-ups spawn around the map, so go and grab them. Open the pause screen to see your necromancer wearing their gear, with all stats and the weapon card.</p>
+<p><b>Saving.</b> Your run saves itself every 15 seconds and whenever you switch apps or close the tab. Use <b>Save &amp; leave to menu</b> on the pause screen, then press <b>Continue Run</b> next time. Your level, upgrades, weapon and armour come back with you, though enemies and zombies are cleared and you get 4 seconds of grace. Starting a new run replaces the saved one.</p>
 <p><b>The map</b> now reaches out beyond the centre: the AO Arena by Victoria, the Manchester Eye in Piccadilly Gardens, the City of Manchester Stadium, Co-op Live and Eastlands to the east, Gorton Tesco, the O2 Apollo in Ardwick, Old Trafford, the Trafford Centre, MediaCityUK with the BBC and the Lowry, and Parrs Wood to the south.</p>
 <p><b>Tall buildings fade</b> when you walk behind them so you can always see yourself. Buildings block movement, so use alleys and streets to kite enemies.</p>
 <p><b>Records and leaderboard.</b> Your best time, kills and level are saved, and the leaderboard shows the best runs by name. Only players with write access to the shared page can post scores. Relaxed difficulty does not count toward records or the leaderboard.</p>`],
@@ -6221,9 +6222,12 @@ function levelUp(){SX('level');G.xp-=G.next;G.lvl++;G.next=Math.round(14+G.lvl*7
   const force=[];if(G.luForce<=4){if(!G.up.nova)force.push('nova');if(!G.up.heirs)force.push('heirs')}
   if(force.length){const f=force[G.luForce%force.length];ch.push(UPS.find(u=>u.id===f))}
   while(ch.length<3&&pool.length){const u=pk(pool);if(!ch.includes(u))ch.push(u);else pool=pool.filter(x=>x!==u)}
+  if(!ch.length)ch.push(...FALLBACK);
   G.lu=ch;showLU();
   fx('ring',G.x,G.y,90,'#ffe27a',.6);G.hp=Math.min(M.maxhp+G.ar.hp,G.hp+12)}
-function applyUp(id){const u=G.up;u[id]++;switch(id){
+const FALLBACK=[{id:'fdmg',n:'Grave Might',d:'+8% damage (endless)',ic:'⚔'},{id:'frate',n:'Restless Dead',d:'+6% fire rate (endless)',ic:'⚡'},{id:'fhp',n:'Eternal Vigil',d:'Heal 40% health and +10 max health',ic:'❤'}];
+function applyUp(id){const u=G.up;u[id]=(u[id]||0)+1;switch(id){
+ case'fdmg':M.dmg*=1.08;break;case'frate':M.rate*=1.06;break;case'fhp':M.maxhp+=10;G.hp=Math.min(M.maxhp+G.ar.hp,G.hp+(M.maxhp+G.ar.hp)*.4);break;
  case'dmg':M.dmg*=1.2;break;case'rate':M.rate*=1.15;break;case'multi':M.multi++;break;case'pierce':M.pierce++;break;case'spd':M.spd*=1.1;break;
  case'hp':M.maxhp+=30;G.hp=Math.min(M.maxhp+G.ar.hp,G.hp+30);break;case'regen':M.regen+=1.2;break;case'magnet':M.magnet*=1.4;break;case'zcap':M.zcap+=5;break;
  case'zpow':M.zpow*=1.25;for(const z of G.zs){z.max*=1.25;z.hp*=1.25}break;case'zraise':M.zraise+=.12;break;case'chain':M.chain+=2;break;case'chaincd':M.chaincd*=.85;break;case'chaindmg':M.chaindmg*=1.3;break;
@@ -6275,7 +6279,7 @@ function heirXp(h,v){const p=h.p;p.xp+=v*(1+.3*(G.up.heirpow||0));const need=5+p
 /* ===================== combat core ===================== */
 function dmgE(e,d,src,noCrit){if(e.hp<=0)return;if(!noCrit&&Math.random()<M.crit)d*=2;if(e.boss)d*=1;e.hp-=d;e.hit=.1;if(src&&src.p)e.lastHeir=src;if(e.hp<=0)killE(e,src)}
 function killE(e,src){if(e.dead)return;e.dead=true;G.kills++;SX(e.boss?'bossdead':'nkill');const T=e.T;wXp(e.boss?30:T.tank?2:1);
-  if(!e.boss&&G.items.filter(i=>i.k==='w').length<3&&Math.random()<(T.tank?.03:.0045))dropWeapon(e.x,e.y,0,0);
+  if(!e.boss&&G.items.filter(i=>i.k==='w').length<3&&((G.wpPity||0)>=22||Math.random()<(T.tank?.22:.035))){dropWeapon(e.x,e.y,0,0);G.wpPity=0}
   G.orbs.push({x:e.x,y:e.y,v:T.xp*(e.boss?25:1),t:0});if(e.boss||T.xp>=3)G.orbs.push({x:e.x+8,y:e.y+4,v:T.xp,t:0});
   if(M.ls&&G.kills%10===0)G.hp=Math.min(M.maxhp+G.ar.hp,G.hp+M.ls);
   if(e.lastHeir)heirXp(e.lastHeir,T.xp);for(const h of G.hr)if(h.alive&&hyp(h.x-e.x,h.y-e.y)<160)heirXp(h,T.xp*.4);
@@ -6286,7 +6290,7 @@ function bossDead(e){G.boss=null;G.shake=14;fx('ring',e.x,e.y,300,'#ffe27a',.9);
   const nA=Math.min(5,G.ar.t+1);if(G.ar.t<5)G.items.push({x:e.x+30,y:e.y,k:'a',v:ARMOURS[nA]});dropWeapon(e.x-26,e.y+8,2,2);if(G.bossN%2===0)dropWeapon(e.x+4,e.y-26,3,3);
   const pu=pk(Object.keys(POWERUPS));G.items.push({x:e.x-34,y:e.y+14,k:'p',v:pu});
   banner(e.name.toUpperCase()+' FALLS','Claim the loot it dropped','#ffe27a')}
-function die(){SX('ndie');G.over=true;RUN=false;recordRun();const nb={t:ST.bestT,k:ST.bestK,l:ST.bestL};
+function die(){SX('ndie');G.over=true;RUN=false;clearSave();recordRun();const nb={t:ST.bestT,k:ST.bestK,l:ST.bestL};
   const el=document.getElementById('necOver');el.hidden=false;
   el.innerHTML='<div class="box"><div class="kick">Manchester city centre</div><h2>THE NECROMANCER FALLS</h2><ul><li>Survived <b>'+fmt(G.t)+'</b></li><li>Foes slain <b>'+G.kills+'</b></li><li>Level reached <b>'+G.lvl+'</b></li><li>Bosses felled <b>'+G.bossN+'</b></li><li>Difficulty <b>'+LH.DIFFS[G.dl].n+'</b></li></ul><div class="eff">'+(G.dl===0?'Relaxed runs do not count towards records or the leaderboard. ':'')+(G.newT?'★ New personal best time! ':'')+(G.newK?'★ New most kills! ':'')+'Best: '+fmt(nb.t)+' · '+nb.k+' kills · level '+nb.l+'</div><div id="necOverLb" class="lb"></div><div class="brow"><button class="up" id="necAgain">Rise again</button><button id="necQuit">Menu</button></div></div>';
   renderBoards();document.getElementById('necAgain').onclick=()=>{el.hidden=true;startRun()};document.getElementById('necQuit').onclick=()=>{el.hidden=true;quit()}}
@@ -6366,7 +6370,7 @@ function update(dt){
   const mr=110*M.magnet;for(const o of G.orbs){o.t+=dt;const d=hyp(G.x-o.x,G.y-o.y);if(d<mr||o.t>9){const s=(380+Math.max(0,mr-d)*3)*dt;o.x+=(G.x-o.x)/(d||1)*s;o.y+=(G.y-o.y)/(d||1)*s}if(d<16){o.dead=true;SX('xp');xpGain(o.v)}}
   G.orbs=G.orbs.filter(o=>!o.dead);
   for(const it of G.items){const d=hyp(G.x-it.x,G.y-it.y);it.age=(it.age||0)+dt;if(it.k==='w'&&!it.no&&it.age>70&&d>200)it.dead=true;if(it.no){if(d>95)it.no=false;continue}if(d<44){if(it.k==='w'){if(G.lu||G.swap)continue;showSwap(it)}else{it.dead=true;claim(it)}}}G.items=G.items.filter(i=>!i.dead);
-  G.wpT-=dt;if(G.wpT<=0){G.wpT=13;if(G.items.filter(i=>i.map).length<4)spawnWpPu()}
+  G.wpPity=(G.wpPity||0)+dt;G.wpT-=dt;if(G.wpT<=0){G.wpT=13;if(G.items.filter(i=>i.map).length<4)spawnWpPu()}
   for(const c of G.corp)c.t-=dt;G.corp=G.corp.filter(c=>c.t>0);
   // passive raising of corpses near the necromancer
   if(G.tk>1.2){G.tk=0;if(G.zs.length<M.zcap&&G.corp.length&&Math.random()<.5)raise(false)}
@@ -6400,9 +6404,11 @@ function hitFx(b,e,d){
 function boom(b,px,py){if(b.boomed)return;b.boomed=1;const R=b.splash;px=px==null?b.x:px;py=py==null?b.y:py;fx('ring',px,py,R*1.3,b.col,.35);fx('burst',px,py,R*.7,'#ffd24a',.3);if(b.kind==='rocket')G.shake=Math.max(G.shake,4);
   for(const e of G.en){if(e.hp<=0)continue;if(hyp(e.x-px,e.y-10-py)<R+e.r){let d=b.dm*(b.kind==='rocket'?.8:.5);if(Math.random()<b.cr)d*=2;dmgE(e,d,null,true);if(b.burn){e.burn=3;e.bd=Math.max(e.bd||0,b.dm*.3)}if(b.slow)e.slow=2.2}}}
 function updBolts(dt){
-  for(const b of G.pr){b.life-=dt;b.x+=b.vx*dt;b.y+=b.vy*dt;
-    if(b.life<=0||solidAt(b.x,b.y)){if(b.splash)boom(b);b.life=0;continue}
-    for(const e of G.en){if(e.hp<=0||b.hits.includes(e))continue;if(Math.abs(e.x-b.x)<e.r+b.r&&Math.abs(e.y-10-b.y)<e.r+b.r+10){b.hits.push(e);let d=b.dm;if(Math.random()<b.cr)d*=2;dmgE(e,d,null,true);hitFx(b,e,d);if(b.splash)boom(b,b.x,b.y);if(b.hits.length>b.pc){b.life=0;if(b.kind!=='flame')fx('burst',b.x,b.y,10,b.col,.18);break}}}}
+  for(const b of G.pr){b.life-=dt;const n=Math.max(1,Math.min(40,Math.ceil(Math.hypot(b.vx,b.vy)*dt/9))),sx=b.vx*dt/n,sy=b.vy*dt/n;
+    for(let k=0;k<n&&b.life>0;k++){b.x+=sx;b.y+=sy;
+      if(solidAt(b.x,b.y)){if(b.splash&&!b.bm){b.bm=1;boom(b)}b.life=0;break}
+      for(const e of G.en){if(e.hp<=0||b.hits.includes(e))continue;if(Math.abs(e.x-b.x)<e.r+b.r&&Math.abs(e.y-10-b.y)<e.r+b.r+10){b.hits.push(e);let d=b.dm;if(Math.random()<b.cr)d*=2;dmgE(e,d,null,true);hitFx(b,e,d);if(b.splash){b.bm=1;boom(b,b.x,b.y)}if(b.hits.length>b.pc){b.life=0;if(b.kind!=='flame')fx('burst',b.x,b.y,10,b.col,.18);break}}}}
+    if(b.life<=0&&b.splash&&!b.bm){b.bm=1;boom(b)}}
   G.pr=G.pr.filter(b=>b.life>0)}
 function dropWeapon(x,y,boost,lvlAdd){G.items.push({x,y,k:'w',v:rollWeapon(boost,lvlAdd),age:0})}
 function spawnWpPu(){const kinds=['wcore','wkit','wdmg','wrate','wcore'];for(let t=0;t<14;t++){const a=Math.random()*6.283,d=rr(300,900),x=G.x+Math.cos(a)*d,y=G.y+Math.sin(a)*d;if(x<60||y<60||x>WW-60||y>WH-60||solidAt(x,y)||BLK[cellOf(x,y)])continue;
@@ -6567,7 +6573,7 @@ function pickLU(i){if(!G.lu||!G.lu[i])return;applyUp(G.lu[i].id);G.lu=null;docum
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function getStats(){let o={};try{o=JSON.parse(localStorage.getItem('lhNecStats')||'{}')}catch(e){}return Object.assign({runs:0,kills:0,time:0,bosses:0,raised:0,bestT:0,bestK:0,bestL:0,top:[]},o)}
 function putStats(){try{localStorage.setItem('lhNecStats',JSON.stringify(ST))}catch(e){}}
-let ST=getStats(),DB=null,MYID=null,CANW=null,PNAME='',BOARD={time:[],kills:[]},LBSTATE='offline',SUBBUSY=false,SUBLAST=0,SUBDIRTY=false;
+let ST=getStats(),DB=null,MYID=null,CANW=null,PNAME='',BOARD={time:[],kills:[],total:[]},LBSTATE='offline',SUBBUSY=false,SUBLAST=0,SUBDIRTY=false;
 try{PNAME=localStorage.getItem('lhNecName')||''}catch(e){}
 const myName=()=>(PNAME.trim()||'Necromancer').slice(0,16);
 function recordRun(){if(!G||G.counted)return;G.counted=true;if(G.t<5)return;
@@ -6580,7 +6586,7 @@ const sbKey=()=>window.__SBKEY||SB.key;
 const sbH=()=>({apikey:sbKey(),Authorization:'Bearer '+sbKey(),'Content-Type':'application/json'});
 function sbId(k){let v='';try{v=localStorage.getItem(k)||''}catch(e){}if(!v){v=(crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)}));try{localStorage.setItem(k,v)}catch(e){}}return v}
 async function sbPoll(){if(document.hidden)return;try{const q=o=>fetch(SB.url+'/rest/v1/necboard_public?select=*&order='+o+'.desc&limit=10',{headers:sbH()}).then(r=>{if(!r.ok)throw 0;return r.json()});
-  const[a,b]=await Promise.all([q('bestTime'),q('bestKills')]);BOARD.time=a;BOARD.kills=b;LBSTATE='live';renderBoards()}catch(e){if(!BOARD.time.length){LBSTATE='error';renderBoards()}}}
+  const[a,b,c]=await Promise.all([q('bestTime'),q('bestKills'),q('totalKills')]);BOARD.time=a;BOARD.kills=b;BOARD.total=c;LBSTATE='live';renderBoards()}catch(e){if(!BOARD.time.length){LBSTATE='error';renderBoards()}}}
 async function sbInit(){if(!sbKey()){LBSTATE='offline';renderBoards();return}DB={sb:1};MYID=sbId('lhNecId');CANW=true;LBSTATE='live';sbPoll();setInterval(sbPoll,20000);renderBoards();if(ST.runs||ST.bestT)lbSubmit(true)}
 async function lbInit(){
   try{const c=window.claude;if(!c||!c.use){return sbInit()}DB=await c.use('db');if(!DB){return sbInit()}
@@ -6589,6 +6595,7 @@ async function lbInit(){
     const col=DB.collection('necboard'),fail=()=>{LBSTATE='error';renderBoards()};
     col.orderBy('bestTime','desc').limit(10).onSnapshot(sn=>{BOARD.time=sn.docs.map(d=>Object.assign({id:d.id},d.data()));renderBoards()},fail);
     col.orderBy('bestKills','desc').limit(10).onSnapshot(sn=>{BOARD.kills=sn.docs.map(d=>Object.assign({id:d.id},d.data()));renderBoards()},fail);
+    col.orderBy('totalKills','desc').limit(10).onSnapshot(sn=>{BOARD.total=sn.docs.map(d=>Object.assign({id:d.id},d.data()));renderBoards()},fail);
     renderBoards();if(ST.runs||ST.bestT)lbSubmit(true)}catch(e){LBSTATE='offline';renderBoards()}}
 async function lbSubmit(force){
   if(!DB||!MYID||CANW===false)return;const now=Date.now();if(SUBBUSY){SUBDIRTY=true;return}if(!force&&now-SUBLAST<30000)return;
@@ -6605,13 +6612,33 @@ async function lbSubmit(force){
     if(!same)await ref.set(doc)}catch(e){if(e&&e.code==='invalid_argument'){CANW=false;LBSTATE='readonly';renderBoards()}}
   SUBBUSY=false;if(SUBDIRTY)setTimeout(()=>lbSubmit(false),2000)}
 function rankOf(){if(!BOARD.time.length)return 0;let r=1;for(const e of BOARD.time)if(e.id!==MYID&&(e.bestTime||0)>G.t)r++;return r}
-function boardHtml(n){n=n||10;const row=(e,i,k)=>'<tr'+(e.id===MYID?' class="me"':'')+'><td>'+(i+1)+'</td><td>'+esc(e.name||'Necromancer')+'</td><td>'+(k==='t'?fmt(e.bestTime||0):(e.bestKills||0))+'</td></tr>';
+function boardHtml(n){n=n||10;const row=(e,i,k)=>'<tr'+(e.id===MYID?' class="me"':'')+'><td>'+(i+1)+'</td><td>'+esc(e.name||'Necromancer')+'</td><td>'+(k==='t'?fmt(e.bestTime||0):k==='T'?(e.totalKills||0):(e.bestKills||0))+'</td></tr>';
   const st={live:'● LIVE leaderboard',readonly:'View-only: scores shown live, yours stay on this device',offline:'Offline: scores are kept on this device only',error:'Leaderboard unavailable right now'}[LBSTATE]||'';
   if(!DB||LBSTATE==='error'){return'<div class="lbst">'+st+'</div><div class="lbcol"><b>Your best runs</b><table>'+(ST.top.length?ST.top.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+fmt(e.t)+'</td><td>'+e.k+' kills</td></tr>').join(''):'<tr><td colspan=3>No runs yet</td></tr>')+'</table></div>'}
   return'<div class="lbst'+(LBSTATE==='live'?' on':'')+'">'+st+'</div><div class="lbs"><div class="lbcol"><b>⏱ Longest survived</b><table>'+(BOARD.time.slice(0,n).map((e,i)=>row(e,i,'t')).join('')||'<tr><td colspan=3>No scores yet: be the first.</td></tr>')+'</table></div>'+
-   '<div class="lbcol"><b>☠ Most kills</b><table>'+(BOARD.kills.slice(0,n).map((e,i)=>row(e,i,'k')).join('')||'<tr><td colspan=3>No scores yet.</td></tr>')+'</table></div></div>'}
+   '<div class="lbcol"><b>☠ Most kills in one run</b><table>'+(BOARD.kills.slice(0,n).map((e,i)=>row(e,i,'k')).join('')||'<tr><td colspan=3>No scores yet.</td></tr>')+'</table></div><div class="lbcol"><b>💀 Total kills (all runs)</b><table>'+(BOARD.total.slice(0,n).map((e,i)=>row(e,i,'T')).join('')||'<tr><td colspan=3>No scores yet.</td></tr>')+'</table></div></div>'}
 function statsHtml(){const t=ST;return'<div class="stg"><span>Runs</span><b>'+t.runs+'</b><span>Best time</span><b>'+fmt(t.bestT)+'</b><span>Most kills (one run)</span><b>'+t.bestK+'</b><span>Highest level</span><b>'+t.bestL+'</b><span>Total kills</span><b>'+t.kills+'</b><span>Time survived</span><b>'+Math.floor(t.time/60)+' min</b><span>Bosses felled</span><b>'+t.bosses+'</b><span>Zombies raised</span><b>'+t.raised+'</b></div>'}
 function renderBoards(){for(const id of['necLb','necOverLb','necPauseLb']){const el=document.getElementById(id);if(el)el.innerHTML=boardHtml(id==='necLb'?10:5)}const sx=document.getElementById('necStats');if(sx)sx.innerHTML=statsHtml()}
+/* ===================== save / continue ===================== */
+const SAVEK='lhNecSave1';let LASTSAVE=0;
+function readSave(){try{const o=JSON.parse(localStorage.getItem(SAVEK)||'null');return o&&o.v===1&&o.t>=10?o:null}catch(e){return null}}
+function clearSave(){try{localStorage.removeItem(SAVEK)}catch(e){}refreshCont()}
+function saveRun(){if(!G||G.over||!RUN||G.t<10||!G.wp)return false;
+  try{const w=G.wp,o={v:1,at:Date.now(),t:G.t,x:G.x,y:G.y,hp:G.hp,xp:G.xp,lvl:G.lvl,next:G.next,kills:G.kills,bossN:G.bossN,nextBoss:G.nextBoss,up:G.up,M,
+    wp:{t:w.t,r:w.r,l:w.l,xp:w.xp,a:w.a.slice()},ar:G.ar.t,cds:G.cds,pool:G.pool.map(h=>({n:h.n,lvl:h.lvl,xp:h.xp,g:h.g})),luForce:G.luForce,dl:G.dl,wpT:G.wpT,wpPity:G.wpPity||0,
+    lu:G.lu?G.lu.map(u=>u.id):null,auto:AUTO,raisedN:G.raisedN||0,bossKills:G.bossN};
+    localStorage.setItem(SAVEK,JSON.stringify(o));return true}catch(e){return false}}
+function continueRun(){const sv=readSave();if(!sv)return false;
+  startRun(false);
+  Object.assign(M,sv.M);for(const k in sv.up)G.up[k]=sv.up[k];
+  Object.assign(G,{t:sv.t,x:sv.x,y:sv.y,hp:Math.max(sv.hp,Math.min(M.maxhp,sv.hp)),xp:sv.xp,lvl:sv.lvl,next:sv.next,kills:sv.kills,bossN:sv.bossN,nextBoss:Math.max(sv.nextBoss,sv.t+25),luForce:sv.luForce,wpT:sv.wpT,wpPity:sv.wpPity,raisedN:sv.raisedN||0,dl:sv.dl});
+  Object.assign(G.cds,sv.cds||{});const w=mkWeapon(sv.wp.t,sv.wp.r,sv.wp.l);w.a=sv.wp.a.slice();w.xp=sv.wp.xp;G.wp=w;G.ar=ARMOURS[sv.ar]||ARMOURS[0];wRefresh();
+  sv.pool.forEach((h,i)=>{if(G.pool[i]){Object.assign(G.pool[i],{lvl:h.lvl,xp:h.xp,alive:false})}});
+  G.inv=4;G.hp=Math.min(G.hp,M.maxhp+G.ar.hp);flowCell=-1;flow(G.x,G.y);if(M.heirs>0)try{summonHeirs(true)}catch(e){}
+  if(TOUCH&&sv.auto)AUTO=true;
+  if(sv.lu){const ch=sv.lu.map(id=>UPS.find(u=>u.id===id)||FALLBACK.find(u=>u.id===id)).filter(Boolean);if(ch.length){G.lu=ch;showLU()}}
+  banner('RUN RESTORED','Welcome back. '+fmt(G.t)+' survived · level '+G.lvl+'. You have 4 seconds of grace.','#7affd8');return true}
+function refreshCont(){const b=document.getElementById('necCont');if(!b)return;const sv=readSave();b.hidden=!sv;if(sv)b.textContent='CONTINUE RUN · '+fmt(sv.t)+' · Lv '+sv.lvl}
 /* ===================== boot / UI ===================== */
 function build(){
   const st=document.createElement('style');st.textContent=`
@@ -6646,7 +6673,7 @@ function build(){
 #nec .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}#nec .card2{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:12px;position:relative;min-height:112px}
 #nec .card2 .ic{font-size:26px}#nec .card2 small{color:var(--dim);font-size:13px}#nec .card2 em{position:absolute;right:8px;top:4px;color:var(--dim);font-style:normal}
 #nec .brow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#nec ul{margin:6px 0;padding-left:18px;line-height:1.7}
-#nec .lb,#modeNec .lb{margin:8px 0}.lbst{font-size:12px;color:var(--dim);margin-bottom:4px}.lbst.on{color:#7affb0}.lbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.lbcol b{font-size:13px;color:var(--hearth);display:block;margin-bottom:3px}.lb table{width:100%;border-collapse:collapse;font-size:13px}.lb td{padding:2px 4px;border-bottom:1px solid rgba(255,255,255,.07)}.lb td:first-child{width:22px;color:var(--dim)}.lb td:last-child{text-align:right}.lb tr.me td{color:var(--hearth);font-weight:700}.stg{display:grid;grid-template-columns:1fr auto 1fr auto;gap:2px 10px;font-size:13px}.stg span{color:var(--dim)}.stg b{color:var(--text);text-align:right}@media(max-width:560px){.lbs{grid-template-columns:1fr}.stg{grid-template-columns:1fr auto}}
+#nec .lb,#modeNec .lb{margin:8px 0}.lbst{font-size:12px;color:var(--dim);margin-bottom:4px}.lbst.on{color:#7affb0}.lbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.lbcol b{font-size:13px;color:var(--hearth);display:block;margin-bottom:3px}.lb table{width:100%;border-collapse:collapse;font-size:13px}.lb td{padding:2px 4px;border-bottom:1px solid rgba(255,255,255,.07)}.lb td:first-child{width:22px;color:var(--dim)}.lb td:last-child{text-align:right}.lb tr.me td{color:var(--hearth);font-weight:700}.stg{display:grid;grid-template-columns:1fr auto 1fr auto;gap:2px 10px;font-size:13px}.stg span{color:var(--dim)}.stg b{color:var(--text);text-align:right}@media(max-width:560px){.lbs{grid-template-columns:1fr}.stg{grid-template-columns:1fr auto}}
 #modeNec .mgen{display:flex;gap:6px;margin:6px 0}#modeNec .mgen button.on{border-color:var(--hearth);color:var(--hearth)}
 #nec .hudl{padding:8px 10px;background:linear-gradient(180deg,rgba(12,18,28,.62),rgba(12,18,28,.38));border:1px solid rgba(255,255,255,.1);border-radius:12px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #nec .bar{height:16px;border:1px solid rgba(255,255,255,.18);border-radius:9px;overflow:hidden;background:rgba(0,0,0,.55);box-shadow:inset 0 1px 3px rgba(0,0,0,.5)}
@@ -6664,14 +6691,14 @@ function build(){
 <div class="mdrop"><div class="mdin"><p class="mdesc">You wake in Piccadilly Gardens with the whole of Manchester hunting you: police, soldiers, exorcists and the Lord Mayor's own champions. Every kill feeds your power. Raise the fallen as zombies, call your dead children back as Heirs, and let the Death Chain leap between your undead to burn the living. Bosses arrive on a timer and drop weapons and armour. Dodge the tram.</p>
 <p class="mdesc" id="necCtl"></p>
 <div class="mgen"><button id="necM" class="on">♂ Necromancer</button><button id="necF">♀ Necromancer</button></div><div class="mdesc"><b>Callsign</b> (shown on the leaderboard)</div><input id="necName" maxlength="16" placeholder="Necromancer" style="width:100%;box-sizing:border-box;padding:7px 9px;background:rgba(255,255,255,.06);border:2px solid var(--line);color:var(--text);font:inherit;margin-bottom:8px"><div id="necBest" class="mdesc"></div><div id="necStats" class="lb"></div><div id="necLb" class="lb"></div>
-<button class="begin" id="necGo">RISE IN MANCHESTER</button><button id="necHow" style="margin-left:8px">How to play</button></div></div></section>`);
+<button class="begin" id="necCont" hidden style="background:#2a9d8f;margin-right:8px">CONTINUE RUN</button><button class="begin" id="necGo">RISE IN MANCHESTER</button><button id="necHow" style="margin-left:8px">How to play</button></div></div></section>`);
   const d=document.createElement('div');d.id='nec';d.hidden=true;
   d.innerHTML=`<canvas id="necCv"></canvas><div class="hudl"><div class="bar"><i id="nhF"></i><span id="nhT"></span></div><div class="bar x"><i id="nxF"></i></div><div class="eq" id="nEq"></div><div id="nLv" style="font-size:12px;color:#5ac8ff;margin-top:2px"></div></div>
 <div class="hudc"><div class="tm" id="nTm">0:00</div><div class="kl" id="nKl"></div><div class="bs" id="nBs" hidden><b id="nBsN"></b><div class="bar"><i id="nBsF"></i></div></div></div>
 <div class="hudr"><button id="nPause">❚❚</button><button id="nQuit">✕</button></div>
 <button class="au" id="nAuto">AUTO</button>
 <div class="pw" id="nPw"><button class="pb" data-p="raise" title="Raise Dead (Q)">🧟<small>Q</small><i></i><s></s></button><button class="pb" data-p="chain" title="Death Chain (E)">⛓<small>E</small><i></i><s></s></button><button class="pb" data-p="nova" title="Bone Nova (R)">☄<small>R</small><i></i><s></s></button><button class="pb" data-p="heirs" title="Fallen Heirs (F)">👑<small>F</small><i></i><s></s></button></div>
-<div class="joy tc" id="nJoy"><b id="nKnob"></b></div><div id="necBn"></div><div id="necLv" hidden></div><div id="necSwap" hidden></div><div id="necOver" hidden></div><div id="necPause" hidden><div class="box wide"><h2>PAUSED</h2><div id="necSheet"></div><div id="necPauseLb" class="lb"></div><div class="brow"><button class="up" id="nResume">Resume</button><button id="nHow">How to play</button><button id="nOpts">⚙ Options</button><button id="nQuit2">Leave to menu</button></div></div></div>`;
+<div class="joy tc" id="nJoy"><b id="nKnob"></b></div><div id="necBn"></div><div id="necLv" hidden></div><div id="necSwap" hidden></div><div id="necOver" hidden></div><div id="necPause" hidden><div class="box wide"><h2>PAUSED</h2><div id="necSheet"></div><div id="necPauseLb" class="lb"></div><div class="brow"><button class="up" id="nResume">Resume</button><button id="nHow">How to play</button><button id="nOpts">⚙ Options</button><button id="nQuit2">Save &amp; leave to menu</button></div></div></div>`;
   const st2=document.createElement('style');st2.textContent=`#nec .box.wide{max-width:900px}#nec .wcmp{display:flex;gap:10px;align-items:stretch;justify-content:center;flex-wrap:wrap}#nec .vs{align-self:center;color:var(--dim);font-weight:700;letter-spacing:.1em}
 #nec .wc{flex:1 1 250px;max-width:330px;min-width:220px;background:rgba(8,12,20,.8);border:2px solid #555;padding:8px 10px;text-align:center}#nec .wh{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
 #nec canvas.wcv{position:static;inset:auto;width:150px;height:76px;max-width:100%;cursor:default;display:inline-block}#nec canvas#necChar{position:static;inset:auto;width:190px;height:230px;cursor:default;display:block;margin:0 auto}#nec .wn{display:block;font-size:17px;margin-top:2px}#nec .wr{font-size:12px;margin:1px 0 4px}#nec .wl{height:5px;background:rgba(255,255,255,.12);margin:2px 0 6px}#nec .wl i{display:block;height:100%}
@@ -6690,7 +6717,7 @@ function build(){
   LH.onKeys=()=>{const L=a=>LH.label('nec',a),N={raise:'Raise Dead',chain:'Death Chain',nova:'Bone Nova',heirs:'Fallen Heirs'};document.querySelectorAll('#nPw .pb').forEach(b=>{const p=b.dataset.p;b.querySelector('small').textContent=L(p);b.title=N[p]+' ('+L(p)+')'});
     const c=$('necCtl');if(c)c.innerHTML='<b>Controls:</b> '+L('up')+' '+L('left')+' '+L('down')+' '+L('right')+' to move, mouse to aim and hold left click to fire (or AUTO). '+Object.keys(N).map(a=>'<b>'+L(a)+'</b> '+N[a]).join(' · ')+' · <b>'+L('auto')+'</b> toggle auto-fire · <b>'+L('pause')+'</b> pause. Rebind in Options. On a touchscreen: joystick bottom left, power buttons bottom right.'};LH.onKeys();
   $('necM').onclick=()=>{GENDER='m';$('necM').classList.add('on');$('necF').classList.remove('on')};$('necF').onclick=()=>{GENDER='f';$('necF').classList.add('on');$('necM').classList.remove('on')};
-  $('necGo').onclick=()=>{startRun(true)};$('necHow').onclick=()=>helpShow('necro');
+  $('necGo').onclick=()=>{clearSave();startRun(true)};$('necCont').onclick=()=>{continueRun()};refreshCont();$('necHow').onclick=()=>helpShow('necro');
   $('nAuto').onclick=()=>{AUTO=!AUTO};$('nPause').onclick=()=>togglePause();$('nQuit').onclick=()=>{if(G&&!G.over)togglePause(true);else quit()};$('nResume').onclick=()=>togglePause(false);$('nQuit2').onclick=()=>quit();
   // pointer aim / fire
   cvs.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&AUTO)return;PTR.down=true;PTR.has=true;PTR.x=e.clientX;PTR.y=e.clientY;try{cvs.setPointerCapture(e.pointerId)}catch(_){}});
@@ -6721,7 +6748,7 @@ const $=id=>document.getElementById(id);
 function nbest(){const e=$('necBest');if(e)e.textContent=ST.runs?'Best run: '+fmt(ST.bestT)+' · '+ST.bestK+' kills · level '+ST.bestL:'No runs yet.'}
 function size(){if(!cvs)return;DPR=Math.min(2,window.devicePixelRatio||1);VW=window.innerWidth;VH=window.innerHeight;cvs.width=Math.round(VW*DPR);cvs.height=Math.round(VH*DPR)}
 function togglePause(v){if(!G||G.over)return;G.paused=v==null?!G.paused:v;if(G.paused){renderBoards();renderSheet()}$('necPause').hidden=!G.paused}
-function frame(ts){if(!RUN)return;RAF=requestAnimationFrame(frame);const dt=Math.min(.05,(ts-LAST)/1000||0);LAST=ts;update(dt);draw()}
+function frame(ts){if(!RUN)return;RAF=requestAnimationFrame(frame);const dt=Math.min(.05,(ts-LAST)/1000||0);LAST=ts;update(dt);draw();if(ts-LASTSAVE>15000){LASTSAVE=ts;saveRun()}}
 function startRun(first){
   if(!CITY)renderCity();TOUCH=('ontouchstart' in window)||navigator.maxTouchPoints>0&&matchMedia('(pointer:coarse)').matches;
   $('nec').classList.toggle('touch',TOUCH);if(first&&TOUCH)AUTO=true;
@@ -6730,9 +6757,11 @@ function startRun(first){
   $('nec').hidden=false;$('necOver').hidden=true;$('necLv').hidden=true;$('necSwap').hidden=true;$('necPause').hidden=true;
   RUN=true;LAST=performance.now();cancelAnimationFrame(RAF);RAF=requestAnimationFrame(frame);
   banner('MANCHESTER IS HUNTING YOU','Kill to grow stronger. A boss comes at 2:00.','#ffb84a')}
-function quit(){if(G&&!G.over)recordRun();RUN=false;cancelAnimationFrame(RAF);$('nec').hidden=true;document.body.classList.remove('inhub');for(const k in KEY)KEY[k]=false;nbest();renderBoards();if(typeof showMenu==='function')showMenu()}
+function quit(){if(G&&!G.over&&RUN){if(!saveRun())recordRun()}RUN=false;cancelAnimationFrame(RAF);$('nec').hidden=true;document.body.classList.remove('inhub');for(const k in KEY)KEY[k]=false;nbest();refreshCont();renderBoards();if(typeof showMenu==='function')showMenu()}
 build();
-globalThis.__necAPI={mkWeapon,wRefresh,showSwap,doSwap,dropWeapon,spawnWpPu,renderSheet,WT,RAR,ATT,togglePause,wst,die:()=>die(),start:()=>startRun(true),step:dt=>{update(dt)},G:()=>G,M:()=>M,draw:()=>draw(),cast,pick:pickLU,applyUp,spawnBoss,UPS,setAuto:v=>{AUTO=v},claim,key:KEY};
+const confirm_=m=>{try{return window.confirm(m)}catch(e){return true}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)saveRun()});window.addEventListener('pagehide',()=>saveRun());
+globalThis.__necAPI={saveRun,continueRun,readSave,clearSave,levelUp:()=>levelUp(),mkWeapon,wRefresh,showSwap,doSwap,dropWeapon,spawnWpPu,renderSheet,WT,RAR,ATT,togglePause,wst,die:()=>die(),start:()=>startRun(true),step:dt=>{update(dt)},G:()=>G,M:()=>M,draw:()=>draw(),cast,pick:pickLU,applyUp,spawnBoss,UPS,setAuto:v=>{AUTO=v},claim,key:KEY};
 })();
 
 /* ---------- tools ---------- */
