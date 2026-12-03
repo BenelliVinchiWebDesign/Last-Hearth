@@ -6573,7 +6573,7 @@ function pickLU(i){if(!G.lu||!G.lu[i])return;applyUp(G.lu[i].id);G.lu=null;docum
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function getStats(){let o={};try{o=JSON.parse(localStorage.getItem('lhNecStats')||'{}')}catch(e){}return Object.assign({runs:0,kills:0,time:0,bosses:0,raised:0,bestT:0,bestK:0,bestL:0,top:[]},o)}
 function putStats(){try{localStorage.setItem('lhNecStats',JSON.stringify(ST))}catch(e){}}
-let ST=getStats(),DB=null,MYID=null,CANW=null,PNAME='',BOARD={time:[],kills:[],total:[]},LBSTATE='offline',SUBBUSY=false,SUBLAST=0,SUBDIRTY=false;
+let LBERR='',ST=getStats(),DB=null,MYID=null,CANW=null,PNAME='',BOARD={time:[],kills:[],total:[]},LBSTATE='offline',SUBBUSY=false,SUBLAST=0,SUBDIRTY=false;
 try{PNAME=localStorage.getItem('lhNecName')||''}catch(e){}
 const myName=()=>(PNAME.trim()||'Necromancer').slice(0,16);
 function recordRun(){if(!G||G.counted)return;G.counted=true;if(G.t<5)return;
@@ -6602,7 +6602,7 @@ async function lbSubmit(force){
   SUBBUSY=true;SUBLAST=now;SUBDIRTY=false;
   if(DB.sb){try{const live=G&&!G.over&&!G.counted&&G.dl>0?{t:G.t,k:G.kills,l:G.lvl}:{t:0,k:0,l:0},mx=(a,b)=>Math.max(+a||0,+b||0);
       const body={p_id:MYID,p_secret:sbId('lhNecSecret'),p_name:myName(),p_time:Math.round(mx(ST.bestT,live.t)),p_kills:mx(ST.bestK,live.k),p_level:mx(ST.bestL,live.l),p_runs:ST.runs,p_total_kills:ST.kills,p_total_time:Math.round(ST.time),p_bosses:ST.bosses};
-      if(body.p_time>0||body.p_kills>0){const r=await fetch(SB.url+'/rest/v1/rpc/submit_score',{method:'POST',headers:sbH(),body:JSON.stringify(body)});if(r.ok)sbPoll()}}catch(e){}
+      if(body.p_time>0||body.p_kills>0){const r=await fetch(SB.url+'/rest/v1/rpc/submit_score',{method:'POST',headers:sbH(),body:JSON.stringify(body)});if(r.ok){LBERR='';sbPoll()}else{let m='';try{m=(await r.text()).slice(0,140)}catch(e){}LBERR='Score not saved ('+r.status+'): '+m;renderBoards()}}}catch(e){LBERR='Score not sent: '+String(e&&e.message||e).slice(0,100);renderBoards()}
     SUBBUSY=false;if(SUBDIRTY)setTimeout(()=>lbSubmit(false),2000);return}
   try{const ref=DB.collection('necboard').doc(MYID);let old={};try{const d=await ref.get();old=(d&&d.data&&d.data())||{}}catch(e){}
     const live=G&&!G.over&&!G.counted&&G.dl>0?{t:G.t,k:G.kills,l:G.lvl}:{t:0,k:0,l:0},mx=(a,b)=>Math.max(+a||0,+b||0);
@@ -6613,9 +6613,9 @@ async function lbSubmit(force){
   SUBBUSY=false;if(SUBDIRTY)setTimeout(()=>lbSubmit(false),2000)}
 function rankOf(){if(!BOARD.time.length)return 0;let r=1;for(const e of BOARD.time)if(e.id!==MYID&&(e.bestTime||0)>G.t)r++;return r}
 function boardHtml(n){n=n||10;const row=(e,i,k)=>'<tr'+(e.id===MYID?' class="me"':'')+'><td>'+(i+1)+'</td><td>'+esc(e.name||'Necromancer')+'</td><td>'+(k==='t'?fmt(e.bestTime||0):k==='T'?(e.totalKills||0):(e.bestKills||0))+'</td></tr>';
-  const st={live:'● LIVE leaderboard',readonly:'View-only: scores shown live, yours stay on this device',offline:'Offline: scores are kept on this device only',error:'Leaderboard unavailable right now'}[LBSTATE]||'';
+  const st={live:'● LIVE leaderboard',readonly:'View-only: scores shown live, yours stay on this device',offline:'Offline: scores are kept on this device only',error:'Leaderboard unavailable right now'}[LBSTATE]||'';const lbe=LBERR?'<div class="lbst" style="color:#ff8a8a">'+LBERR.replace(/[<>&]/g,'')+'</div>':'';
   if(!DB||LBSTATE==='error'){return'<div class="lbst">'+st+'</div><div class="lbcol"><b>Your best runs</b><table>'+(ST.top.length?ST.top.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+fmt(e.t)+'</td><td>'+e.k+' kills</td></tr>').join(''):'<tr><td colspan=3>No runs yet</td></tr>')+'</table></div>'}
-  return'<div class="lbst'+(LBSTATE==='live'?' on':'')+'">'+st+'</div><div class="lbs"><div class="lbcol"><b>⏱ Longest survived</b><table>'+(BOARD.time.slice(0,n).map((e,i)=>row(e,i,'t')).join('')||'<tr><td colspan=3>No scores yet: be the first.</td></tr>')+'</table></div>'+
+  return'<div class="lbst'+(LBSTATE==='live'?' on':'')+'">'+st+'</div>'+lbe+'<div class="lbs"><div class="lbcol"><b>⏱ Longest survived</b><table>'+(BOARD.time.slice(0,n).map((e,i)=>row(e,i,'t')).join('')||'<tr><td colspan=3>No scores yet: be the first.</td></tr>')+'</table></div>'+
    '<div class="lbcol"><b>☠ Most kills in one run</b><table>'+(BOARD.kills.slice(0,n).map((e,i)=>row(e,i,'k')).join('')||'<tr><td colspan=3>No scores yet.</td></tr>')+'</table></div><div class="lbcol"><b>💀 Total kills (all runs)</b><table>'+(BOARD.total.slice(0,n).map((e,i)=>row(e,i,'T')).join('')||'<tr><td colspan=3>No scores yet.</td></tr>')+'</table></div></div>'}
 function statsHtml(){const t=ST;return'<div class="stg"><span>Runs</span><b>'+t.runs+'</b><span>Best time</span><b>'+fmt(t.bestT)+'</b><span>Most kills (one run)</span><b>'+t.bestK+'</b><span>Highest level</span><b>'+t.bestL+'</b><span>Total kills</span><b>'+t.kills+'</b><span>Time survived</span><b>'+Math.floor(t.time/60)+' min</b><span>Bosses felled</span><b>'+t.bosses+'</b><span>Zombies raised</span><b>'+t.raised+'</b></div>'}
 function renderBoards(){for(const id of['necLb','necOverLb','necPauseLb']){const el=document.getElementById(id);if(el)el.innerHTML=boardHtml(id==='necLb'?10:5)}const sx=document.getElementById('necStats');if(sx)sx.innerHTML=statsHtml()}
